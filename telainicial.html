@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="telainicial.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+        </div>
+
+       
+
+        <nav class="menu-lateral">
+            <ul>
+                 <li><a href="./index.html"> Início</a></li>
+                <li><a href="./telacadastroaluno.html"> Cadastrar Aluno</a></li>
+                <li><a href="./telalistagemturma.html"> Listar turma</a></li>
+                <li><a href="./telacadastroturma.html">Cadastrar Turma</a></li>
+                <li><a href="./telacadastroprojeto.html"> Cadastrar Projeto</a></li>
+                <li><a href="./portfolio.html"> Portfólio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="conteudo-principal">
+            <h2>Bem-vindo(a)!</h2>
+            <p class="subtitulo">Escolha uma das opções abaixo para navegar pelo sistema:</p>
+
+            <section class="cards-navegacao">
+                <a href="./telacadastroaluno.html" class="card">
+                    <i class="fa-solid fa-user-plus icone-card"></i>
+                    <h3>Cadastrar Aluno</h3>
+                    <p>Adicione um novo aluno com matrícula, turma e situação.</p>
+                    <span id="total-alunos" class="contador">0 alunos salvos</span>
+                </a>
+               
+                <a href="./telacadastroturma.html" class="card">
+                    <i class="fa-solid fa-user-plus icone-card"></i>
+                    <h3>Cadastrar Turma</h3>
+                    <p>Adicione uma nova turma com professor e alunos.</p>
+                    <span id="total-turmas" class="contador">0 turmas salvos</span>
+                </a>
+
+                <a href="./telalistagemturma.html" class="card">
+                    <i class="fa-solid fa-users icone-card"></i>
+                    <h3>Listar turma</h3>
+                    <p>Veja as turmas cadastradas e abra a foto em modal.</p>
+                </a>
+
+                <a href="./telacadastroprojeto.html" class="card">
+                    <i class="fa-solid fa-folder-plus icone-card"></i>
+                    <h3>Cadastrar Projeto</h3>
+                    <p>Registre projetos com responsável, prazo e status.</p>
+                    <span id="total-projetos" class="contador">0 projetos salvos</span>
+                </a>
+            </section>
+        </div>
+    </main>
+
+  
+</body>
+</html>
